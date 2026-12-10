@@ -17,7 +17,7 @@ I compared Logistic Regression, Random Forest, and Naive Bayes using MLflow. Log
 Deployed the model as a REST API using Databricks Model Serving and validated it with a successful prediction.
 
 ![Serving Endpoint](images/serving_ready.png)
-![API Response](images/api_response.png)
+![API Response](images/api__response.png)
 
 ## GenAI Integration
 Added GenAI using Databricks SQL `ai_query()` to generate natural language summaries of customer reviews for deep business insights.
@@ -26,5 +26,6 @@ Added GenAI using Databricks SQL `ai_query()` to generate natural language summa
 
 ## Tech Stack
 Databricks, PySpark, Delta Lake, MLflow, Unity Catalog, Model Serving, GenAI (Llama-3).# amazon-reviews-sentiment-pipeline
+# amazon-reviews-sentiment-pipeline
 # amazon-reviews-sentiment-pipeline
 # amazon-reviews-sentiment-pipeline
